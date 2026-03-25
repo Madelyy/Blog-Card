@@ -4,9 +4,8 @@
     <meta name = "description" content = "Business Blog Card">
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&family=Lora:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&family=Lora:wght@400;500&display=swap" as="style">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&family=Lora:wght@400;500&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
     <link
       rel="icon"
       href="resources/favicon.ico"
@@ -150,8 +149,14 @@
     <main class = "cards">
       <div class = "container">
         <div class = "card">
-          <img class = "hero" src = "resources/hero-image-1.jpg" alt = "Image" loading = "lazy">
-          <img class = "overlay" src = "resources/white-overlay.svg" alt = "Overlay">
+          <img 
+            src = "resources/hero-image-1.jpg"
+            width="418"
+            height="280"
+            decoding="async"
+            fetchpriority = "high"
+          >
+          <img class = "overlay" src = "resources/white-overlay.svg" alt = "Overlay" width = "418" height = "68">
           <div class = "body">
             <p class = "header">Perfect Solution for small business</p>
             <p class = "body-2">
@@ -159,7 +164,12 @@
               You can use tools like Ringy.
             </p>
             <div class = "content">
-              <img src = "resources/avatar-image-business-card-1.png" alt = "Avatar">
+              <img 
+                src="resources/avatar-image-business-card-1.png"
+                width="40"
+                height="40"
+                loading="lazy"
+              >
               <div class =  "auth">
                 <p class = "name"><strong>Amy Burgess</strong></p>
                 <p>Customer Manager, Solution Oy</p>
